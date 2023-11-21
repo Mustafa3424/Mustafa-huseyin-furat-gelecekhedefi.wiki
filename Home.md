@@ -1,0 +1,2 @@
+Welcome to the Mustafa-huseyin-furat-gelecekhedefi wiki!
+Öncelikle bu bölümü seçmem deki en büyük faktörler ailem ve çevrem oldu.Onların yanı sıra da benim uzun yıllardır bilgisayar alanına ilgili olmam, araştırmayı sevmem ve bu uğur da disiplinli çalışmam bana benim için en uygun bölümün yazılım mühendisliği olduğun gösterdi.Ayrıca ileri ki hedefim olan yurt dışı için de benim için güzel bi kapı açacağını düşünüyorum.
